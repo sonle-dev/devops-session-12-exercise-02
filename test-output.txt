@@ -1,0 +1,8 @@
+== 1. nginx -t
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+== 2. Backend xử lý 90 giây
+Cấu hình cũ : HTTP 504 sau 60.005216s
+Cấu hình mới: HTTP 200 sau 90.015324s, nội dung: Bao cao xong
+2026/12/28 07:19:37 [error] 50#50: *1 upstream timed out (110: Operation timed out) while reading response header from upstream, client: 172.17.0.1, server: api.example.com, request: "GET /api/export/bao-cao HTTP/1.1", upstream: "http://127.0.0.1:8080/api/export/bao-cao", host: "api.example.com"
+== PASS
